@@ -1,0 +1,178 @@
+// Классы размеров
+@mixin generate_size_class($property, $interval, $min, $max, $class-namber) {
+    @for $i from $min through $max {
+        &-#{$i*$class-namber} {
+            #{$property}: #{$i*$interval};
+        }
+    }
+}
+
+@mixin generate_size_class_rem_persent_auto($property, $interval, $min, $max, $class-namber) {
+    @for $i from $min through $max {
+        &-#{$i*$class-namber} {#{$property}: #{$i*$interval};}
+    }
+    @for $i from 1 through 20 {
+        $p: $i * 5%;
+        &-#{$i * 5}p {#{$property}: #{$p};}
+    }
+    @for $i from 1 through 8 {
+        $p: $i * (100/9);
+        &-#{$i}#{$i}p {#{$property}: #{$p};}
+    }
+    &-auto {#{$property}: auto;}
+}
+
+// &-*
+@media(min-width: 0px) {
+    .w {@include generate_size_class_rem_persent_auto('width', 1rem, 0, 30, 10);}
+    .w-100vw {width: 100vw}
+    .h {@include generate_size_class_rem_persent_auto('height', 0.25rem, 0, 20, 10);}
+    .gap {@include generate_size_class_rem_persent_auto('gap', 0.25rem, 0, 20, 10);}
+    .p {@include generate_size_class_rem_persent_auto('padding', 0.25rem, 0, 20, 10);}
+    .ps, .px {@include generate_size_class_rem_persent_auto('padding-left', 0.25rem, 0, 20, 10);}
+    .pe, .px {@include generate_size_class_rem_persent_auto('padding-right', 0.25rem, 0, 20, 10);}
+    .pt, .py {@include generate_size_class_rem_persent_auto('padding-top', 0.25rem, 0, 20, 10);}
+    .pb, .py {@include generate_size_class_rem_persent_auto('padding-bottom', 0.25rem, 0, 20, 10);}
+    .m {@include generate_size_class_rem_persent_auto('margin', 0.25rem, 0, 20, 10);}
+    .ms, .mx {@include generate_size_class_rem_persent_auto('margin-left', 0.25rem, 0, 20, 10);}
+    .me, .mx {@include generate_size_class_rem_persent_auto('margin-right', 0.25rem, 0, 20, 10);}
+    .mt, .my {@include generate_size_class_rem_persent_auto('margin-top', 0.25rem, 0, 20, 10);}
+    .mb, .my {@include generate_size_class_rem_persent_auto('margin-bottom', 0.25rem, 0, 20, 10);}
+    .round {@include generate_size_class_rem_persent_auto('border-radius', 0.25rem, 0, 20, 10);}
+}
+
+// &-sm-*
+@media(min-width: 576px) {
+    .w-sm {@include generate_size_class_rem_persent_auto('width', 0.25rem, 0, 20, 10);}
+    .h-sm {@include generate_size_class_rem_persent_auto('height', 0.25rem, 0, 20, 10);}
+    .gap-sm {@include generate_size_class_rem_persent_auto('gap', 0.25rem, 0, 20, 10);}
+    .p-sm {@include generate_size_class_rem_persent_auto('padding', 0.25rem, 0, 20, 10);}
+    .ps-sm, .px-sm {@include generate_size_class_rem_persent_auto('padding-left', 0.25rem, 0, 20, 10);}
+    .pe-sm, .px-sm {@include generate_size_class_rem_persent_auto('padding-right', 0.25rem, 0, 20, 10);}
+    .pt-sm, .py-sm {@include generate_size_class_rem_persent_auto('padding-top', 0.25rem, 0, 20, 10);}
+    .pb-sm, .py-sm {@include generate_size_class_rem_persent_auto('padding-bottom', 0.25rem, 0, 20, 10);}
+    .m-sm {@include generate_size_class_rem_persent_auto('margin', 0.25rem, 0, 20, 10);}
+    .ms-sm, .mx-sm {@include generate_size_class_rem_persent_auto('margin-left', 0.25rem, 0, 20, 10);}
+    .me-sm, .mx-sm {@include generate_size_class_rem_persent_auto('margin-right', 0.25rem, 0, 20, 10);}
+    .mt-sm, .my-sm {@include generate_size_class_rem_persent_auto('margin-top', 0.25rem, 0, 20, 10);}
+    .mb-sm, .my-sm {@include generate_size_class_rem_persent_auto('margin-bottom', 0.25rem, 0, 20, 10);}
+    .round-sm {@include generate_size_class_rem_persent_auto('border-radius', 0.25rem, 0, 20, 10);}
+}
+
+// &-md-*
+@media(min-width: 768px) {
+    .w-md {@include generate_size_class_rem_persent_auto('width', 0.25rem, 0, 20, 10);}
+    .h-md {@include generate_size_class_rem_persent_auto('height', 0.25rem, 0, 20, 10);}
+    .gap-md {@include generate_size_class_rem_persent_auto('gap', 0.25rem, 0, 20, 10);}
+    .p-md {@include generate_size_class_rem_persent_auto('padding', 0.25rem, 0, 20, 10);}
+    .ps-md, .px-md {@include generate_size_class_rem_persent_auto('padding-left', 0.25rem, 0, 20, 10);}
+    .pe-md, .px-md {@include generate_size_class_rem_persent_auto('padding-right', 0.25rem, 0, 20, 10);}
+    .pt-md, .py-md {@include generate_size_class_rem_persent_auto('padding-top', 0.25rem, 0, 20, 10);}
+    .pb-md, .py-md {@include generate_size_class_rem_persent_auto('padding-bottom', 0.25rem, 0, 20, 10);}
+    .m-md {@include generate_size_class_rem_persent_auto('margin', 0.25rem, 0, 20, 10);}
+    .ms-md, .mx-md {@include generate_size_class_rem_persent_auto('margin-left', 0.25rem, 0, 20, 10);}
+    .me-md, .mx-md {@include generate_size_class_rem_persent_auto('margin-right', 0.25rem, 0, 20, 10);}
+    .mt-md, .my-md {@include generate_size_class_rem_persent_auto('margin-top', 0.25rem, 0, 20, 10);}
+    .mb-md, .my-md {@include generate_size_class_rem_persent_auto('margin-bottom', 0.25rem, 0, 20, 10);}
+    .round-md {@include generate_size_class_rem_persent_auto('border-radius', 0.25rem, 0, 20, 10);}
+}
+
+// &-lg-*
+@media(min-width: 992px) {
+    .w-lg {@include generate_size_class_rem_persent_auto('width', 0.25rem, 0, 20, 10);}
+    .h-lg {@include generate_size_class_rem_persent_auto('height', 0.25rem, 0, 20, 10);}
+    .gap-lg {@include generate_size_class_rem_persent_auto('gap', 0.25rem, 0, 20, 10);}
+    .p-lg {@include generate_size_class_rem_persent_auto('padding', 0.25rem, 0, 20, 10);}
+    .ps-lg, .px-lg {@include generate_size_class_rem_persent_auto('padding-left', 0.25rem, 0, 20, 10);}
+    .pe-lg, .px-lg {@include generate_size_class_rem_persent_auto('padding-right', 0.25rem, 0, 20, 10);}
+    .pt-lg, .py-lg {@include generate_size_class_rem_persent_auto('padding-top', 0.25rem, 0, 20, 10);}
+    .pb-lg, .py-lg {@include generate_size_class_rem_persent_auto('padding-bottom', 0.25rem, 0, 20, 10);}
+    .m-lg {@include generate_size_class_rem_persent_auto('margin', 0.25rem, 0, 20, 10);}
+    .ms-lg, .mx-lg {@include generate_size_class_rem_persent_auto('margin-left', 0.25rem, 0, 20, 10);}
+    .me-lg, .mx-lg {@include generate_size_class_rem_persent_auto('margin-right', 0.25rem, 0, 20, 10);}
+    .mt-lg, .my-lg {@include generate_size_class_rem_persent_auto('margin-top', 0.25rem, 0, 20, 10);}
+    .mb-lg, .my-lg {@include generate_size_class_rem_persent_auto('margin-bottom', 0.25rem, 0, 20, 10);}
+    .round-lg {@include generate_size_class_rem_persent_auto('border-radius', 0.25rem, 0, 20, 10);}
+}
+
+// &-xl-*
+@media(min-width: 1200px) {
+    .w-xl {@include generate_size_class_rem_persent_auto('width', 0.25rem, 0, 20, 10);}
+    .h-xl {@include generate_size_class_rem_persent_auto('height', 0.25rem, 0, 20, 10);}
+    .gap-xl {@include generate_size_class_rem_persent_auto('gap', 0.25rem, 0, 20, 10);}
+    .p-xl {@include generate_size_class_rem_persent_auto('padding', 0.25rem, 0, 20, 10);}
+    .ps-xl, .px-xl {@include generate_size_class_rem_persent_auto('padding-left', 0.25rem, 0, 20, 10);}
+    .pe-xl, .px-xl {@include generate_size_class_rem_persent_auto('padding-right', 0.25rem, 0, 20, 10);}
+    .pt-xl, .py-xl {@include generate_size_class_rem_persent_auto('padding-top', 0.25rem, 0, 20, 10);}
+    .pb-xl, .py-xl {@include generate_size_class_rem_persent_auto('padding-bottom', 0.25rem, 0, 20, 10);}
+    .m-xl {@include generate_size_class_rem_persent_auto('margin', 0.25rem, 0, 20, 10);}
+    .ms-xl, .mx-xl {@include generate_size_class_rem_persent_auto('margin-left', 0.25rem, 0, 20, 10);}
+    .me-xl,.mx-xl {@include generate_size_class_rem_persent_auto('margin-right', 0.25rem, 0, 20, 10);}
+    .mt-xl,.my-xl {@include generate_size_class_rem_persent_auto('margin-top', 0.25rem, 0, 20, 10);}
+    .mb-xl, .my-xl {@include generate_size_class_rem_persent_auto('margin-bottom', 0.25rem, 0, 20, 10);}
+    .round-xl {@include generate_size_class_rem_persent_auto('border-radius', 0.25rem, 0, 20, 10);}
+}
+
+// &-xxl-*
+@media(min-width: 1400px) {
+    .w-xxl {@include generate_size_class_rem_persent_auto('width', 0.25rem, 0, 20, 10);}
+    .h-xxl {@include generate_size_class_rem_persent_auto('height', 0.25rem, 0, 20, 10);}
+    .gap-xxl {@include generate_size_class_rem_persent_auto('gap', 0.25rem, 0, 20, 10);}
+    .p-xxl {@include generate_size_class_rem_persent_auto('padding', 0.25rem, 0, 20, 10);}
+    .ps-xxl, .px-xxl {@include generate_size_class_rem_persent_auto('padding-left', 0.25rem, 0, 20, 10);}
+    .pe-xxl, .px-xxl {@include generate_size_class_rem_persent_auto('padding-right', 0.25rem, 0, 20, 10);}
+    .pt-xxl, .py-xxl {@include generate_size_class_rem_persent_auto('padding-top', 0.25rem, 0, 20, 10);}
+    .pb-xxl, .py-xxl {@include generate_size_class_rem_persent_auto('padding-bottom', 0.25rem, 0, 20, 10);}
+    .m-xxl {@include generate_size_class_rem_persent_auto('margin', 0.25rem, 0, 20, 10);}
+    .ms-xxl, .mx-xxl {@include generate_size_class_rem_persent_auto('margin-left', 0.25rem, 0, 20, 10);}
+    .me-xxl, .mx-xxl {@include generate_size_class_rem_persent_auto('margin-right', 0.25rem, 0, 20, 10);}
+    .mt-xxl, .my-xxl {@include generate_size_class_rem_persent_auto('margin-top', 0.25rem, 0, 20, 10);}
+    .mb-xxl, .my-xxl {@include generate_size_class_rem_persent_auto('margin-bottom', 0.25rem, 0, 20, 10);}
+    .round-xxl {@include generate_size_class_rem_persent_auto('border-radius', 0.25rem, 0, 20, 10);}
+}
+
+.circle {
+    aspect-ratio: 1;
+    @extend .round-45p;
+}
+
+// Maps паттернов теней
+$b-shadow-pattern: (
+    standart-1: 0 0 0.25rem 0.25rem,
+    standart-2: 0 0 0.5rem 0.5rem,
+    standart-3: 0 0 0.75rem 0.5rem,
+    standart-4: 0 0 1rem 1rem,
+    standart-5: 0 0 1.25rem 1.25rem,
+    smoke-1: 0 0 1rem 0.25em,
+    smoke-2: 0 0 2rem 0.5rem,
+    smoke-3: 0 0 3rem 0.75rem,
+    smoke-4: 0 0 4rem 1rem,
+    smoke-5: 0 0 5rem 1.25rem,
+    b-solid-1: 0 0 0 0.25rem,
+    b-solid-2: 0 0 0 0.5rem,
+    b-solid-3: 0 0 0 0.75rem,
+    b-solid-4: 0 0 0 1rem,
+    b-solid-5: 0 0 0 1.25em,
+    inset-standart-1: 0 0 0.25rem 0.25rem inset,
+    inset-standart-2: 0 0 0.5rem 0.5rem inset,
+    inset-standart-3: 0 0 0.75rem 0.5rem inset,
+    inset-standart-4: 0 0 1rem 1rem inset,
+    inset-standart-5: 0 0 1.25rem 1.25rem inset,
+    inset-smoke-1: 0 0 1rem 0.25rem inset,
+    inset-smoke-2: 0 0 2rem 0.5rem inset,
+    inset-smoke-3: 0 0 3rem 0.75rem inset,
+    inset-smoke-4: 0 0 4rem 1rem inset,
+    inset-smoke-5: 0 0 5rem 1.25rem inset,
+    inset-b-solid-1: 0 0 0.25rem inset,
+    inset-b-solid-2: 0 0 0.5rem inset,
+    inset-b-solid-3: 0 0 0.75rem inset,
+    inset-b-solid-4: 0 0 1rem inset,
+    inset-b-solid-5: 0 0 1.25rem inset,
+);
+
+// Классы с паттернами теней
+@each $pattern-name, $pattern-code in $b-shadow-pattern {
+    .b-shadow-#{$pattern-name} {
+        box-shadow: var(--b_shadow_color) #{$pattern-code};
+    }
+}

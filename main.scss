@@ -1,0 +1,30 @@
+@import "./node/colors";
+@import "./node/sizes";
+@import "./node/fonts";
+@import "./node/positions-elements";
+
+* {
+    background-color: var(--bg_color);
+    background-repeat: no-repeat;
+    background-position: center;
+    color: var(--t_color);
+    @extend .m-0, .p-0;
+    box-sizing: border-box;
+    
+}
+
+.aspect-ratio {
+    aspect-ratio: 1;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+}
+
+.card {
+    --_bg_color: var(--bg_color), #{$white};
+    background-color: var(--_bg_color);
+    @extend .p-20, .p-sm-50, .p-md-70, .p-xl-100;
+    @extend .round-20, .round-sm-50, .round-md-70, .round-xl-100;
+}

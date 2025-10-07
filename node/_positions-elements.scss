@@ -1,0 +1,44 @@
+.f-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.f-between-center {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.f-between-stretch {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.d-contents {
+    display: contents;
+}
+
+.column {
+    flex-direction: column;
+    grid-auto-flow: column dense;
+}
+
+.row {
+    flex-direction: row;
+    grid-auto-flow: row dense;
+}
+
+.float-start {
+    float: left;
+}
+
+.float-end {
+    float: end;
+}
+
+@for $i from 1 through 5 {
+    .z-#{$i}00 {z-index: #{$i}00;}  
+    .z-n#{$i}00 {z-index: #{$i * -1}00;}  
+}

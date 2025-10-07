@@ -1,0 +1,61 @@
+:root {
+    font-family:
+        system-ui, -apple-system, 
+        "Segoe UI", Roboto, 
+        "Helvetica Neue", "Noto Sans", 
+        "Liberation Sans", Arial, sans-serif, 
+        "Apple Color Emoji", "Segoe UI Emoji", 
+        "Segoe UI Symbol", "Noto Color Emoji"
+    ;
+}
+
+@mixin font-size-generate {
+    @for $i from 0 through 100 {
+        &-#{$i}0 {
+            font-size: #{$i * 0.25 + 0.5}rem;
+        }
+    }
+}
+
+@media (min-width: 0px) {.fs {@include font-size-generate;}}
+@media (min-width: 576px) {.fs-sm {@include font-size-generate;}}
+@media (min-width: 768px) {.fs-md {@include font-size-generate;}}
+@media (min-width: 992px) {.fs-lg {@include font-size-generate;}}
+@media (min-width: 1200px) {.fs-xl {@include font-size-generate;}}
+@media (min-width: 1400px) {.fs-xxl {@include font-size-generate;}}
+
+// @mixin @generate_size_class находится в _sizes.scss
+.fw, %fw {@include generate_size_class($property: 'font-weight', $interval: 100, $min: 1, $max: 9, $class-namber: 100)}
+.lh, %lh {
+    @include generate_size_class($property: 'line-height', $interval: 0.1em, $min: 0, $max: 20, $class-namber: 10);
+    &-p {
+        @include generate_size_class($property: 'line-height', $interval: 5%, $min: 1, $max: 20, $class-namber: 5);
+        @include generate_size_class($property: 'line-height', $interval: 11.11111%, $min: 1, $max: 8, $class-namber: 11);
+    }
+}
+
+.t-start {text-align: start;}
+.t-center {text-align: center;}
+.t-end {text-align: end;}
+
+.t-decoration-none, .t-decoration-none * {text-decoration: none;}
+
+.l-none, .l-none * {list-style: none;}
+
+.t-nowrap {
+    text-wrap: nowrap;
+}
+
+$t-shadow-pattern: (
+    smoke-1: 0 0 0.025em,
+    smoke-2: 0 0 0.05em,
+    smoke-3: 0 0 0.075em,
+    blur: 0 0 0,
+);
+
+// Классы с паттернами теней
+@each $pattern-name, $pattern-code in $t-shadow-pattern {
+    .t-shadow-#{$pattern-name} {
+        text-shadow: var(--t_shadow_color) #{$pattern-code};
+    }
+}
