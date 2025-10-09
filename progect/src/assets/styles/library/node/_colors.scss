@@ -1,0 +1,443 @@
+:root {
+    --red: #f00;
+    --orange: #f80;
+    --yellow: #ff0;
+    --yellowgreen: #8f0;
+    --green: #0f0;
+    --greencyan: #0f8;
+    --cyan: #0ff;
+    --cyanblue: #08f;
+    --blue: #00f;
+    --violet: #80f;
+    --purple: #f0f;
+    --pink: #f08;
+
+    --red_dark: #a00;
+    --orange_dark: #a40;
+    --yellow_dark: #aa0;
+    --yellowgreen_dark: #4a0;
+    --green_dark: #0a0;
+    --greencyan_dark: #0a4;
+    --cyan_dark: #0aa;
+    --cyanblue_dark: #04a;
+    --blue_dark: #00a;
+    --violet_dark: #40a;
+    --purple_dark: #a0a;
+    --pink_dark: #a04;
+
+    --red_light: #f44;
+    --orange_light: #f84;
+    --yellow_light: #ff4;
+    --yellowgreen_light: #8f4;
+    --green_light: #4f4;
+    --greencyan_light: #4f8;
+    --cyan_light: #4ff;
+    --cyanblue_light: #48f;
+    --blue_light: #44f;
+    --violet_light: #84f;
+    --purple-light: #f4f;
+    --pink_light: #f48;
+    
+    --white: #fff;
+    --gray_10: #eee;
+    --gray_20: #ddd;
+    --gray_30: #ccc;
+    --gray_40: #bbb;
+    --gray_50: #aaa;
+    --gray_60: #999;
+    --gray_70: #888;
+    --gray_80: #777;
+    --gray_90: #666;
+    --gray_100: #555;
+    --gray-110: #444;
+    --gray_120: #333;
+    --gray_130: #222;
+    --gray_140: #111;
+    --black: #000;
+
+    --red_transparent: #f008;
+    --orange_transparent: #f808;
+    --yellow_transparent: #ff08;
+    --yellowgreen_transparent: #8f08;
+    --green_transparent: #0f08;
+    --greencyan_transparent: #0f88;
+    --cyan_transparent: #0ff8;
+    --cyanblue_transparent: #08f8;
+    --blue_transparent: #00f8;
+    --violet_transparent: #80f8;
+    --purple_transparent: #f0f8;
+    --pink_transparent: #f088;
+
+    --red_dark_transparent: #a008;
+    --orange_dark_transparent: #a408;
+    --yellow_dark_transparent: #aa08;
+    --yellowgreen_dark_transparent: #4a08;
+    --green_dark_transparent: #0a08;
+    --greencyan_dark_transparent: #0a48;
+    --cyan_dark_transparent: #0aa8;
+    --cyanblue_dark_transparent: #04a8;
+    --blue_dark_transparent: #00a8;
+    --violet_dark_transparent: #40a8;
+    --purple_dark_transparent: #a0a8;
+    --pink_dark_transparent: #a048;
+
+    --red_light_transparent: #f448;
+    --orange_light_transparent: #f848;
+    --yellow_light_transparent: #ff48;
+    --yellowgreen_light_transparent: #8f48;
+    --green_light_transparent: #4f48;
+    --greencyan_light_transparent: #4f88;
+    --cyan_light_transparent: #4ff8;
+    --cyanblue_light_transparent: #48f8;
+    --blue_light_transparent: #44f8;
+    --violet_light_transparent: #84f8;
+    --purple_light_transparent: #f4f8;
+    --pink_light_transparent: #f488;
+
+    --white_transparent: #fff8;
+    --gray_10_transparent: #eee8;
+    --gray_20_transparent: #ddd8;
+    --gray_30_transparent: #ccc8;
+    --gray_40_transparent: #bbb8;
+    --gray_50_transparent: #aaa8;
+    --gray_60_transparent: #9998;
+    --gray_70_transparent: #8888;
+    --gray_80_transparent: #7778;
+    --gray_90_transparent: #6668;
+    --gray_100_transparent: #5558;
+    --gray_110_transparent: #4448;
+    --gray_120_transparent: #3338;
+    --gray_130_transparent: #2228;
+    --gray_140_transparent: #1118;
+    --black_transparent: #0008;
+}
+
+$red: var(--red);
+$orange: var(--orange);
+$yellow: var(--yellow);
+$yellowgreen: var(--yellowgreen);
+$green: var(--green);
+$greencyan: var(--greencyan);
+$cyan: var(--cyan);
+$cyanblue: var(--cyanblue);
+$blue: var(--blue);
+$violet: var(--violet);
+$purple: var(--purple);
+$pink: var(--pink);
+
+$red_dark: var(--red_dark);
+$orange_dark: var(--orange_dark);
+$yellow_dark: var(--yellow_dark);
+$yellowgreen_dark: var(--yellowgreen_dark);
+$green_dark: var(--green_dark);
+$greencyan_dark: var(--greencyan_dark);
+$cyan_dark: var(--cyan_dark);
+$cyanblue_dark: var(--cyanblue_dark);
+$blue_dark: var(--blue_dark);
+$violet_dark: var(--violet_dark);
+$purple_dark: var(--purple_dark);
+$pink_dark: var(--pink_dark);
+
+$red_light: var(--red_light);
+$orange_light: var(--orange_light);
+$yellow_light: var(--yellow_light);
+$yellowgreen_light: var(--yellowgreen_light);
+$green_light: var(--green_light);
+$greencyan_light: var(--greencyan_light);
+$cyan_light: var(--cyan_light);
+$cyanblue_light: var(--cyanblue_light);
+$blue_light: var(--blue_light);
+$violet_light: var(--violet_light);
+$purple-light: var(--purple-light);
+$pink_light: var(--pink_light);
+
+$white: var(--white);
+$gray_10: var(--gray_10);
+$gray_20: var(--gray_20);
+$gray_30: var(--gray_30);
+$gray_40: var(--gray_40);
+$gray_50: var(--gray_50);
+$gray_60: var(--gray_60);
+$gray_70: var(--gray_70);
+$gray_80: var(--gray_80);
+$gray_90: var(--gray_90);
+$gray_100: var(--gray_100);
+$gray-110: var(--gray-110);
+$gray_120: var(--gray_120);
+$gray_130: var(--gray_130);
+$gray_140: var(--gray_140);
+$black: var(--black);
+
+$red_transparent: var(--red_transparent);
+$orange_transparent: var(--orange_transparent);
+$yellow_transparent: var(--yellow_transparent);
+$yellowgreen_transparent: var(--yellowgreen_transparent);
+$green_transparent: var(--green_transparent);
+$greencyan_transparent: var(--greencyan_transparent);
+$cyan_transparent: var(--cyan_transparent);
+$cyanblue_transparent: var(--cyanblue_transparent);
+$blue_transparent: var(--blue_transparent);
+$violet_transparent: var(--violet_transparent);
+$purple_transparent: var(--purple_transparent);
+$pink_transparent: var(--pink_transparent);
+
+$red_dark_transparent: var(--red_dark_transparent);
+$orange_dark_transparent: var(--orange_dark_transparent);
+$yellow_dark_transparent: var(--yellow_dark_transparent);
+$yellowgreen_dark_transparent: var(--yellowgreen_dark_transparent);
+$green_dark_transparent: var(--green_dark_transparent);
+$greencyan_dark_transparent: var(--greencyan_dark_transparent);
+$cyan_dark_transparent: var(--cyan_dark_transparent);
+$cyanblue_dark_transparent: var(--cyanblue_dark_transparent);
+$blue_dark_transparent: var(--blue_dark_transparent);
+$violet_dark_transparent: var(--violet_dark_transparent);
+$purple_dark_transparent: var(--purple_dark_transparent);
+$pink_dark_transparent: var(--pink_dark_transparent);
+
+$red_light_transparent: var(--red_light_transparent);
+$orange_light_transparent: var(--orange_light_transparent);
+$yellow_light_transparent: var(--yellow_light_transparent);
+$yellowgreen_light_transparent: var(--yellowgreen_light_transparent);
+$green_light_transparent: var(--green_light_transparent);
+$greencyan_light_transparent: var(--greencyan_light_transparent);
+$cyan_light_transparent: var(--cyan_light_transparent);
+$cyanblue_light_transparent: var(--cyanblue_light_transparent);
+$blue_light_transparent: var(--blue_light_transparent);
+$violet_light_transparent: var(--violet_light_transparent);
+$purple_light_transparent: var(--purple_light_transparent);
+$pink_light_transparent: var(--pink_light_transparent);
+
+$white_transparent: var(--white_transparent);
+$gray_10_transparent: var(--gray_10_transparent);
+$gray_20_transparent: var(--gray_20_transparent);
+$gray_30_transparent: var(--gray_30_transparent);
+$gray_40_transparent: var(--gray_40_transparent);
+$gray_50_transparent: var(--gray_50_transparent);
+$gray_60_transparent: var(--gray_60_transparent);
+$gray_70_transparent: var(--gray_70_transparent);
+$gray_80_transparent: var(--gray_80_transparent);
+$gray_90_transparent: var(--gray_90_transparent);
+$gray_100_transparent: var(--gray_100_transparent);
+$gray_110_transparent: var(--gray_110_transparent);
+$gray_120_transparent: var(--gray_120_transparent);
+$gray_130_transparent: var(--gray_130_transparent);
+$gray_140_transparent: var(--gray_140_transparent);
+$black_transparent: var(--black_transparent);
+
+// Map цветов
+$ful_colors: (
+    red: $red,
+    orange: $orange,
+    yellow: $yellow,
+    yellowgreen: $yellowgreen,
+    green: $green,
+    greencyan: $greencyan,
+    cyan: $cyan,
+    cyanblue: $cyanblue,
+    blue: $blue,
+    violet: $violet,
+    purple: $purple,
+    pink: $pink,
+
+    red-light: $red_light,
+    orange-light: $orange_light,
+    yellow-light: $yellow_light,
+    yellowgreen-light: $yellowgreen_light,
+    green-light: $green_light,
+    greencyan-light: $greencyan_light,
+    cyan-light: $cyan_light,
+    cyanblue-light: $cyanblue_light,
+    blue-light: $blue_light,
+    violet-light: $violet_light,
+    purple-light: $purple_light,
+    pink-light: $pink_light,
+
+    red-dark: $red_dark,
+    orange-dark: $orange_dark,
+    yellow-dark: $yellow_dark,
+    yellowgreen-dark: $yellowgreen_dark,
+    green-dark: $green_dark,
+    greencyan-dark: $greencyan_dark,
+    cyan-dark: $cyan_dark,
+    cyanblue-dark: $cyanblue_dark,
+    blue-dark: $blue_dark,
+    violet-dark: $violet_dark,
+    purple-dark: $purple_dark,
+    pink-dark: $pink_dark,
+
+    white: $white,
+    gray-10: $gray_10,
+    gray-20: $gray_20,
+    gray-30: $gray_30,
+    gray-40: $gray_40,
+    gray-50: $gray_50,
+    gray-60: $gray_60,
+    gray-70: $gray_70,
+    gray-80: $gray_80,
+    gray-90: $gray_90,
+    gray-100: $gray_100,
+    gray-110: $gray_110,
+    gray-120: $gray_120,
+    gray-130: $gray_130,
+    gray-140: $gray_140,
+    black: $black,
+
+    red-transparent: $red_transparent,
+    orange-transparent: $orange_transparent,
+    yellow-transparent: $yellow_transparent,
+    yellowgreen-transparent: $yellowgreen_transparent,
+    green-transparent: $green_transparent,
+    greencyan-transparent: $greencyan_transparent,
+    cyan-transparent: $cyan_transparent,
+    cyanblue-transparent: $cyanblue_transparent,
+    blue-transparent: $blue_transparent,
+    violet-transparent: $violet_transparent,
+    purple-transparent: $purple_transparent,
+    pink-transparent: $pink_transparent,
+
+    red-dark-transparent: $red_dark_transparent,
+    orange-dark-transparent: $orange_dark_transparent,
+    yellow-dark-transparent: $yellow_dark_transparent,
+    yellowgreen-dark-transparent: $yellowgreen_dark_transparent,
+    green-dark-transparent: $green_dark_transparent,
+    greencyan-dark-transparent: $greencyan_dark_transparent,
+    cyan-dark-transparent: $cyan_dark_transparent,
+    cyanblue-dark-transparent: $cyanblue_dark_transparent,
+    blue-dark-transparent: $blue_dark_transparent,
+    violet-dark-transparent: $violet_dark_transparent,
+    purple-dark-transparent: $purple_dark_transparent,
+    pink-dark-transparent: $pink_dark_transparent,
+
+    red-light-transparent: $red_light_transparent,
+    orange-light-transparent: $orange_light_transparent,
+    yellow-light-transparent: $yellow_light_transparent,
+    yellowgreen-light-transparent: $yellowgreen_light_transparent,
+    green-light-transparent: $green_light_transparent,
+    greencyan-light-transparent: $greencyan_light_transparent,
+    cyan-light-transparent: $cyan_light_transparent,
+    cyanblue-light-transparent: $cyanblue_light_transparent,
+    blue-light-transparent: $blue_light_transparent,
+    violet-light-transparent: $violet_light_transparent,
+    purple-light-transparent: $purple_light_transparent,
+    pink-light-transparent: $pink_light_transparent,
+
+    white-transparent: $white_transparent,
+    gray-10-transparent: $gray_10_transparent,
+    gray-20-transparent: $gray_20_transparent,
+    gray-30-transparent: $gray_30_transparent,
+    gray-40-transparent: $gray_40_transparent,
+    gray-50-transparent: $gray_50_transparent,
+    gray-60-transparent: $gray_60_transparent,
+    gray-70-transparent: $gray_70_transparent,
+    gray-80-transparent: $gray_80_transparent,
+    gray-90-transparent: $gray_90_transparent,
+    gray-100-transparent: $gray_100_transparent,
+    gray-110-transparent: $gray_110_transparent,
+    gray-120-transparent: $gray_120_transparent,
+    gray-130-transparent: $gray_130_transparent,
+    gray-140-transparent: $gray_140_transparent,
+    black-transparent: $black_transparent,
+    // : $,
+);
+
+// @mixin генератор цветных классов
+@mixin generate_property_color_class($property) {
+    @each $color-name, $color-variable in $ful-colors {
+        &-#{$color-name}, &-hover-#{$color-name}:hover, &-active-#{$color-name}:active {
+            #{$property}: #{$color-variable};
+        }
+    }
+}
+
+// Цветные классы
+.bg {@include generate_property_color_class('--bg_color');}
+.t {@include generate_property_color_class('--t_color');}
+
+// Maps теней
+$transparent-colors: (
+    red: $red_transparent,
+    orange: $orange_transparent,
+    yellow: $yellow_transparent,
+    yellowgreen: $yellowgreen_transparent,
+    green: $green_transparent,
+    greencyan: $greencyan_transparent,
+    cyan: $cyan_transparent,
+    cyanblue: $cyanblue_transparent,
+    blue: $blue_transparent,
+    violet: $violet_transparent,
+    purple: $purple_transparent,
+    pink: $pink_transparent,
+
+    red-dark: $red_dark_transparent,
+    orange-dark: $orange_dark_transparent,
+    yellow-dark: $yellow_dark_transparent,
+    yellowgreen-dark: $yellowgreen_dark_transparent,
+    green-dark: $green_dark_transparent,
+    greencyan-dark: $greencyan_dark_transparent,
+    cyan-dark: $cyan_dark_transparent,
+    cyanblue-dark: $cyanblue_dark_transparent,
+    blue-dark: $blue_dark_transparent,
+    violet-dark: $violet_dark_transparent,
+    purple-dark: $purple_dark_transparent,
+    pink-dark: $pink_dark_transparent,
+
+    red-light: $red_light_transparent,
+    orange-light: $orange_light_transparent,
+    yellow-light: $yellow_light_transparent,
+    yellowgreen-light: $yellowgreen_light_transparent,
+    green-light: $green_light_transparent,
+    greencyan-light: $greencyan_light_transparent,
+    cyan-light: $cyan_light_transparent,
+    cyanblue-light: $cyanblue_light_transparent,
+    blue-light: $blue_light_transparent,
+    violet-light: $violet_light_transparent,
+    purple-light: $purple_light_transparent,
+    pink-light: $pink_light_transparent,
+
+    white: $white_transparent,
+    gray-10: $gray_10_transparent,
+    gray-20: $gray_20_transparent,
+    gray-30: $gray_30_transparent,
+    gray-40: $gray_40_transparent,
+    gray-50: $gray_50_transparent,
+    gray-60: $gray_60_transparent,
+    gray-70: $gray_70_transparent,
+    gray-80: $gray_80_transparent,
+    gray-90: $gray_90_transparent,
+    gray-100: $gray_100_transparent,
+    gray-110: $gray_110_transparent,
+    gray-120: $gray_120_transparent,
+    gray-130: $gray_130_transparent,
+    gray-140: $gray_140_transparent,
+    black: $black_transparent,
+    // : $,
+);
+
+// Классы цветных теней
+@each $color-name, $color-variable in $transparent-colors {
+    .b-shadow {
+        &-#{$color-name} {
+            --b_shadow_color: #{$color-variable};
+        }
+    }
+}
+// Генератор --b_shadow_color находится в файле _sizes.scss
+@each $color-name, $color-variable in $transparent-colors {
+    .t-shadow {
+        &-#{$color-name} {
+            --t_shadow_color: #{$color-variable};
+        }
+    }
+}
+// Генератор --t_shadow_color находится в файле _fonts.scss
+
+// Особые классы
+@for $i from 0 through 23 {
+    .t-gradient {
+        &-#{$i*15} {
+            color: transparent !important;
+            background-clip: text;
+            background-image: linear-gradient(#{$i*15deg}, var(--bg_color) 33%, var(--t_color) 67%);
+        }
+    }
+}
