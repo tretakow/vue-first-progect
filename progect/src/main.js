@@ -1,10 +1,7 @@
 import { createApp } from 'vue';
+import App from './App.vue';
+import router from './router';
 
-import Header from './components/Header.vue'
-createApp(Header).mount('#header');
-
-import DataCats from './components/DataCats.vue'
-createApp(DataCats).mount('#DataCats');
-
-import Footer from './components/Footer.vue'
-createApp(Footer).mount('#footer');
+const app = createApp(App);
+app.use(router);
+app.mount('#app');

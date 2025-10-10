@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "img": "/src/assets/img/cat.webp",
+    "alt": "Спящий рыжий кот",
+    "description": "Люблю рыжих котиков"
+  },
+  {
+    "id": 2,
+    "img": "/src/assets/img/cat2.webp",
+    "alt": "Серый кот, с плохой фотогеничностью",
+    "description": "Стоит отодвинуть камеру и немного приподнять"
+  },
+  {
+    "id": 3,
+    "img": "/src/assets/img/cat3.webp",
+    "alt": "Серый улыбающийся кот",
+    "description": "От улыбки станет мир светлей"
+  },
+  {
+    "id": 4,
+    "img": "/src/assets/img/cat4.webp",
+    "alt": "Рыжий надменный кот",
+    "description": "Сердитых я тоже уважаю"
+  }
+]

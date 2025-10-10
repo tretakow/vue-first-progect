@@ -4,21 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Приложение на vue.js</title>
+ 
     <link rel="icon" href="/public/cat-logo.svg">
-    <link rel="stylesheet" href="/src/assets/styles/library-config.css">
 
-    <title>Главная страница</title>
+    <base href="/">
+   
+    <link rel="stylesheet" href="/src/assets/styles/library-config.css">
   </head>
   <body class="bg-gray-110">
-    <header id="header"></header>
-    <main class="container my-130 f-center column gap-130">
-      <h1 class="t-center t-gradient-30 t-red bg-orange fs-160 fs-lg-250 lh-110 fw-900">ГЛАВНАЯ СТРАНИЦА</h1>
-      <div class="bg-white p-70 round-70 w-75p b-shadow-smoke-5 b-shadow-black">
-        <p class="fs-50 mb-70">Это главная страница, и она главная</p>
-        <p class="fs-50">К другим страницам я пытался подключить бд</p>
-      </div>
-    </main>
-    <footer id="footer" style="position: fixed; bottom: 0;"></footer>
+    <div id="app"></div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

@@ -1,32 +1,26 @@
-<!-- src/components/Products.vue -->
+<!-- src/components/DataCats.vue -->
 <template>
-  <div class="container">
-    <div v-for="product in products" :key="product.id" class="product-card">
-      <img :src="product.img" :alt="product.alt" class="product-image" />
-      <h2>{{ product.description }}</h2>
+  <div class="f-center column gap-130">
+    <div v-for="cat in cats" :key="cat.id" class="bg-white round-50 pb-30">
+      <img :src="cat.img" :alt="cat.alt" class="w-100p round-50">
+      <h2 class="t-center t-orange">{{ cat.description }}</h2>
     </div>
   </div>
 </template>
 
 <script>
-import { fetchProducts } from '@/api'; // Импортируем функцию из api.js
+import catsData from '@/data/data.json';
 
 export default {
-  name: 'Products',
+  name: 'DataCats',
   data() {
     return {
-      products: [] // Массив для хранения данных
+      cats: catsData
     };
-  },
-  async created() {
-    try {
-      this.products = await fetchProducts(); // Получаем данные через функцию из api.js
-    } catch (error) {
-      console.error('Ошибка при загрузке данных:', error);
-    }
   }
 }
 </script>
 
 <style scoped>
+/* Стиль тут можно дополнить по своему усмотрению */
 </style>
